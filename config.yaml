@@ -1,0 +1,40 @@
+api:
+  base_url: ""
+  api_key: ""
+  model: "gpt"
+  temperature: 0.7
+
+
+data:
+  database_dir: "database/spider_data/spider_data/database"
+  tables_file: "database/spider_data/spider_data/tables.json"
+  output_dir: "output"
+
+synthesis:
+  rounds: 3
+  samples_per_round: 10
+  difficulty_distribution:
+    easy: 0.4
+    medium: 0.4
+    hard: 0.2
+
+validation:
+  timeout_seconds: 30
+
+evaluation:
+  ppl_model: "models/Qwen2.5-Coder-0.5B-Instruct"
+  score_model: "models/roberta-base"
+  alpha: 0.5
+  beta: 0.5
+  device: "cpu"
+
+selection:
+  top_k: 1000
+  threshold: 0.3
+  difficulty_ratio:
+    easy: 0.3
+    medium: 0.5
+    hard: 0.2
+
+seed: 42
+log_level: "INFO"

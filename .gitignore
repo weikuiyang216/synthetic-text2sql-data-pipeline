@@ -1,0 +1,11 @@
+models/
+__MACOSX/
+output/
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.venv/
+venv/
+env/
